@@ -1,6 +1,6 @@
 # OpenSkydive · An open-source alternative to OpenAI Skydive
 
-**English** · [简体中文](readme/README.zh-CN.md) · [繁體中文](readme/README.zh-TW.md) · [日本語](readme/README.ja.md) · [한국어](readme/README.ko.md)<br>
+**English** · [简体中文](readme/README.zh-CN.md) · [繁體中文](readme/README.zh-TW.md) · [日本語](readme/README.ja.md) · [한국어](readme/README.ko.md)
 [Deutsch](readme/README.de.md) · [Français](readme/README.fr.md) · [Español](readme/README.es.md) · [Português (Brasil)](readme/README.pt-BR.md) · [Italiano](readme/README.it.md) · [Nederlands](readme/README.nl.md)<br>
 [Bahasa Indonesia](readme/README.id.md) · [Tiếng Việt](readme/README.vi.md) · [Türkçe](readme/README.tr.md) · [Русский](readme/README.ru.md) · [العربية](readme/README.ar.md)
 
