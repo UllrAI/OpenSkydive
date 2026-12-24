@@ -24,4 +24,6 @@ The comparison page at each locale’s `openai-skydive/` URL includes the `#sour
 
 The silent `public/chart.mp4` records the 1120 × 640 browser demo at 10 fps. Choose bars with the legend below, then move the legend right before the second step completes. The native images show the actual SwiftUI Practice view rendered at 2× with the chart type highlighted, using English and Simplified Chinese. They show the offline sample with no real user data.
 
-Umami measures clicks to the star button, source files, browser demo and release pages. Event properties are limited to page type and language. GitHub confirms stars and downloads separately.
+Umami measures clicks to the star button, source files, browser demo and release pages. GitHub confirms stars and downloads separately.
+
+The homepage tracks `magxai-impression` once per page when at least half the promotion is visible and `magxai-click` on activation. Both include page, language and placement (`hero`). Compare clicks with impressions for click-through rate. MagX AI attributes arrivals to `utm_source=openskydive`, `utm_medium=referral`, `utm_campaign=magxai` and `utm_content=hero`.

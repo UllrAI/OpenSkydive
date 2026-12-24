@@ -126,6 +126,8 @@ function renderPage(locale, page) {
   let description = `OpenSkydive · ${ui.pitch} — ${doc.querySelector('.native-intro').textContent} ${ui.rows[0][3]}`
   let body
   if (page === 'home') {
+    const magxPath = {'zh-Hans': '/', 'zh-Hant': '/zh-hant/', ja: '/ja/', ko: '/ko/', es: '/es/'}[lang] ?? '/en/'
+    const magx = `https://magxai.com${magxPath}?utm_source=openskydive&amp;utm_medium=referral&amp;utm_campaign=magxai&amp;utm_content=hero`
     body = `<div class="sky">
       ${nav}
       <div class="hero">
@@ -137,6 +139,11 @@ function renderPage(locale, page) {
           ${demoButton}
         </div>
         <div class="requirements"><a class="mac-preview" href="${preview.href}" ${event('release-open')}>${preview.textContent}</a> <span dir="ltr">Apple silicon · macOS 14+</span></div>
+        <a class="magx" href="${magx}" target="_blank" rel="sponsored noopener" ${event('magxai-click')} data-umami-event-placement="hero">
+          <img src="/magxai.svg" alt="" width="36" height="36">
+          <span><strong>${ui.magx[0]}</strong><bdi>MagX AI</bdi> · ${ui.magx[1]}</span>
+          <span aria-hidden="true">↗</span>
+        </a>
       </div>
     </div>
     <main>

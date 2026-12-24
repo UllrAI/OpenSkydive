@@ -85,6 +85,7 @@
 }
 
 .hero { position: relative; padding: clamp(84px, 7vw, 164px) 0 clamp(175px, 14.3vw, 350px) }
+.home .hero { padding-bottom: clamp(88px, 8vw, 260px) }
 .hero .native-label {
   display: inline-block;
   margin-bottom: 16px;
@@ -106,6 +107,29 @@
   text-shadow: 0 1px 5px #123680;
 }
 .requirements a { color: inherit; font-weight: 600 }
+.magx {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+  max-width: min(92%, 460px);
+  margin: 26px auto 0;
+  padding: 10px 16px 10px 12px;
+  border: 1px solid #ffffff65;
+  border-radius: 16px;
+  background: #092c87bf;
+  color: #e0eeff;
+  text-align: start;
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+.magx:hover, .magx:focus-visible { background: #07277fd9; border-color: white }
+.magx img { background: white; border-radius: 11px; padding: 3px }
+.magx strong { display: block; color: white; font-size: 15px; font-weight: 620 }
+.magx bdi { font-weight: 650; color: white }
+.magx [aria-hidden] { font-size: 18px; color: white }
 .home .hero h1 { margin: 0 }
 .hero .wordmark {
   display: block;
@@ -137,11 +161,15 @@
   .positioning, .hero .native-intro { max-width: 60% }
   .sky { background-size: 114% 100%; background-position: 32% center; min-height: 0 }
   .hero { padding: 90px 0 165px }
+  .home .hero { padding-bottom: 78px }
   .hero .wordmark { font-size: 10vw }
 }
 @media (max-width: 740px) {
-  .hero { padding: 58px 0 clamp(250px, 59vw, 340px) }
+  .hero, .home .hero { padding: 58px 0 clamp(250px, 59vw, 340px) }
   .hero .wordmark { font-size: 13.3vw }
+  .magx { margin-top: 20px; gap: 8px; padding: 9px 11px; font-size: 12px }
+  .magx strong { font-size: 14px }
+  .magx img { width: 32px; height: 32px }
   .positioning, .hero .native-intro { max-width: min(88%, 430px); font-size: 17px; letter-spacing: -.015em }
   .hero .positioning { margin-top: 18px }
   .hero .native-intro, .missing .positioning { margin-bottom: 26px }
@@ -150,6 +178,7 @@
   .positioning:lang(zh), .native-intro:lang(zh) { font-size: clamp(14px, 4.1vw, 18px) }
 }
 @media (max-width: 370px) {
+  .magx [aria-hidden] { display: none }
   .hero .cta { padding: 0 12px; font-size: 13px }
   .hero .cta svg { width: 15px }
 }

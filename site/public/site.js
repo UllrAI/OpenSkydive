@@ -19,3 +19,22 @@ if (document.body.classList.contains('home') &&
     (location.hash === '#workspace' || new URLSearchParams(location.search).has('task'))) {
   location.replace('demo/' + location.search + location.hash)
 }
+
+const magx = document.querySelector('.hero .magx')
+if (magx && 'IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(([entry]) => {
+    if (document.hidden || entry.intersectionRatio < 0.5) return
+    document.removeEventListener('visibilitychange', observe)
+    observer.disconnect()
+    const {umamiEventPage: page, umamiEventLanguage: language, umamiEventPlacement: placement} = magx.dataset
+    const record = () => window.umami?.track('magxai-impression', {page, language, placement})
+    if (window.umami) record()
+    else window.addEventListener('load', record, {once: true})
+  }, {threshold: 0.5})
+  function observe() {
+    if (document.hidden) observer.disconnect()
+    else observer.observe(magx)
+  }
+  document.addEventListener('visibilitychange', observe)
+  observe()
+}
