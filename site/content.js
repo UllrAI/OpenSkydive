@@ -1,7 +1,7 @@
 export const copy = {
   en: {
     magx: ['Your agent can use a computer. What about an iPhone?', 'A magnetic accessory that lets AI control a real iPhone. No jailbreak required.', 'See how it works'],
-    magxShort: ['Can AI use an iPhone?', 'Magnetic accessory. No jailbreak.', 'See how'],
+    magxShort: ['Can your agent use an iPhone?', 'One magnetic add-on. No jailbreak.', 'See how it works'],
     comparisonTitle: 'OpenAI Skydive Alternative for Mac',
     comparisonIntro: 'Compare OpenSkydive with OpenAI Skydive on Mac. Try the browser demo, check what runs locally and build the open-source SwiftUI app.',
     choice: 'If you already have Skydive in ChatGPT, you can start there. Choose OpenSkydive to inspect the code, build your own Mac app or use your own OpenRouter key. To try a correction without sharing a window, start in the browser.',
@@ -46,7 +46,7 @@ export const copy = {
   },
   zh: {
     magx: ['Agent 会用电脑了，iPhone 呢？', '一款让 AI 直接操作 iPhone 的磁吸配件，无需越狱。', '揭秘工作原理'],
-    magxShort: ['Agent 也能用 iPhone？', '磁吸配件，无需越狱。', '看原理'],
+    magxShort: ['让 Agent 直接操作你的 iPhone', '一枚磁吸配件，无需越狱。', '看它怎么做到的'],
     comparisonTitle: 'OpenAI Skydive 替代方案对比',
     comparisonIntro: '在 Mac 上比较 OpenSkydive 和 OpenAI Skydive。先在线试用，再了解哪些功能可以离线运行，以及如何从源码构建 SwiftUI 应用。',
     choice: '如果你的 ChatGPT 已有 Skydive，可以直接在里面操作。想查看源码、自己构建 Mac 应用或使用自己的 OpenRouter 密钥，可以选 OpenSkydive。只想体验中途改口，无需共享窗口，打开网页演示即可。',
@@ -91,7 +91,7 @@ export const copy = {
   },
   'zh-tw': {
     magx: ['Agent 會用電腦了，iPhone 呢？', '一款讓 AI 直接操作 iPhone 的磁吸配件，無需越獄。', '看看運作原理'],
-    magxShort: ['Agent 也能用 iPhone？', '磁吸配件，無需越獄。', '看原理'],
+    magxShort: ['讓 Agent 直接操作你的 iPhone', '一枚磁吸配件，不必越獄。', '看它怎麼做到的'],
     comparisonTitle: 'OpenAI Skydive 替代方案比較',
     comparisonIntro: '比較 Mac 上的 OpenSkydive 與 OpenAI Skydive。試用網頁示範，了解哪些功能可離線使用，以及如何從原始碼建置 SwiftUI 應用程式。',
     choice: '若你的 ChatGPT 已提供 Skydive，可直接在裡面操作。若想檢視原始碼、自行建置 Mac 應用程式或使用自己的 OpenRouter 金鑰，可選 OpenSkydive。只想試試中途改口，網頁示範不需要分享視窗。',
@@ -136,7 +136,7 @@ export const copy = {
   },
   ja: {
     magx: ['AI エージェントはパソコンを操作できる。では iPhone は？', 'AI が実際の iPhone を操作できるマグネット式アクセサリ。脱獄は不要です。', '仕組みを見る'],
-    magxShort: ['AI が iPhone を操作？', 'マグネット式。脱獄不要。', '仕組みを見る'],
+    magxShort: ['AI に iPhone 操作を任せる？', '背面にピタッと装着。脱獄不要。', '仕組みを見る'],
     comparisonTitle: 'Mac 向け OpenAI Skydive の代替アプリ',
     comparisonIntro: 'OpenSkydive と OpenAI Skydive を Mac で比較。ブラウザで操作を試し、オフラインで使える機能や SwiftUI アプリのビルド方法を確認できます。',
     choice: 'ChatGPT で Skydive が使える方は、そのまま作業を始められます。コードを確認したい、自分で Mac アプリをビルドしたい、自分の OpenRouter キーを使いたい場合は OpenSkydive を選べます。途中で指示を変えるだけなら、画面を共有せずブラウザで試せます。',
@@ -181,7 +181,7 @@ export const copy = {
   },
   ko: {
     magx: ['컴퓨터를 다루는 AI 에이전트, iPhone도 가능할까요?', 'AI가 실제 iPhone을 조작할 수 있게 해 주는 자석식 액세서리입니다. 탈옥은 필요 없어요.', '작동 원리 보기'],
-    magxShort: ['AI가 iPhone을 조작해요?', '탈옥 없이 자석식 액세서리로.', '작동 원리'],
+    magxShort: ['AI에게 iPhone을 맡겨 볼까요?', '뒷면에 착 붙이세요. 탈옥은 필요 없어요.', '작동 원리 보기'],
     comparisonTitle: 'Mac용 OpenAI Skydive 대안 비교',
     comparisonIntro: 'Mac에서 OpenSkydive와 OpenAI Skydive를 비교하세요. 브라우저 데모를 체험하고 오프라인 기능과 SwiftUI 앱 빌드 방법을 확인할 수 있습니다.',
     choice: 'ChatGPT에서 이미 Skydive를 쓸 수 있다면 바로 시작하세요. 코드를 살펴보거나 직접 Mac 앱을 빌드하고 내 OpenRouter 키를 쓰려면 OpenSkydive를 선택하세요. 브라우저에서는 창을 공유하지 않고도 도중에 지시를 바꿔 볼 수 있습니다.',
@@ -226,7 +226,7 @@ export const copy = {
   },
   de: {
     magx: ['Dein Agent kann einen Computer bedienen. Und ein iPhone?', 'Mit diesem magnetischen Zubehör steuert die KI ein echtes iPhone. Ohne Jailbreak.', 'So funktioniert’s'],
-    magxShort: ['KI am iPhone?', 'Magnetisches Zubehör. Kein Jailbreak.', 'So geht’s'],
+    magxShort: ['Dein Agent am iPhone?', 'Magnetisch befestigt. Kein Jailbreak.', 'So geht’s'],
     comparisonTitle: 'Open-Source-Alternative zu OpenAI Skydive für Mac',
     comparisonIntro: 'Vergleiche OpenSkydive mit OpenAI Skydive auf dem Mac. Teste die Browser-Demo und erfahre, was offline läuft und wie du die SwiftUI-App baust.',
     choice: 'Wenn du Skydive in ChatGPT hast, kannst du dort direkt loslegen. Mit OpenSkydive kannst du den Code prüfen, die Mac-App selbst bauen und deinen eigenen OpenRouter-Schlüssel verwenden. In der Demo kannst du Anweisungen ändern, ohne ein Fenster freizugeben.',
@@ -271,7 +271,7 @@ export const copy = {
   },
   fr: {
     magx: ['Votre agent sait utiliser un ordinateur. Et un iPhone\u202f?', 'Un accessoire magnétique qui permet à l’IA de piloter un vrai iPhone sans jailbreak.', 'Voir comment ça marche'],
-    magxShort: ['L’IA pilote un iPhone\u202f?', 'Accessoire magnétique, sans jailbreak.', 'Voir comment'],
+    magxShort: ['Votre IA pilote un iPhone\u202f?', 'Fixation magnétique, sans jailbreak.', 'Voir comment'],
     comparisonTitle: 'Alternative à OpenAI Skydive sur Mac',
     comparisonIntro: 'Comparez OpenSkydive et OpenAI Skydive sur Mac. Essayez la démo, découvrez les fonctions hors ligne et compilez l’application SwiftUI.',
     choice: 'Si vous avez déjà accès à Skydive dans ChatGPT, commencez directement dans cette application. OpenSkydive vous permet de lire le code, de compiler votre application Mac et d’utiliser votre clé OpenRouter. Dans la démo, vous pouvez changer de consigne sans partager de fenêtre.',
@@ -316,7 +316,7 @@ export const copy = {
   },
   es: {
     magx: ['Tu agente sabe usar un ordenador. ¿Y un iPhone?', 'Un accesorio magnético para que la IA controle un iPhone real sin hacer jailbreak.', 'Cómo funciona'],
-    magxShort: ['¿La IA usa un iPhone?', 'Accesorio magnético sin jailbreak.', 'Ver cómo'],
+    magxShort: ['¿Tu IA controla un iPhone?', 'Se acopla con imanes. Sin jailbreak.', 'Ver cómo'],
     comparisonTitle: 'Alternativa a OpenAI Skydive para Mac',
     comparisonIntro: 'Compara OpenSkydive con OpenAI Skydive en Mac. Prueba la demo, descubre qué funciona sin conexión y compila la app de SwiftUI.',
     choice: 'Si ya tienes Skydive en ChatGPT, puedes empezar allí. Con OpenSkydive puedes revisar el código, compilar la app para Mac y usar tu propia clave de OpenRouter. Prueba a cambiar una instrucción en el navegador sin compartir ninguna ventana.',
@@ -361,7 +361,7 @@ export const copy = {
   },
   'pt-br': {
     magx: ['Seu agente sabe usar um computador. E um iPhone?', 'Um acessório magnético que permite à IA controlar um iPhone de verdade, sem jailbreak.', 'Veja como funciona'],
-    magxShort: ['IA no iPhone?', 'Acessório magnético, sem jailbreak.', 'Veja como'],
+    magxShort: ['Sua IA controla o iPhone?', 'Encaixe magnético, sem jailbreak.', 'Veja como'],
     comparisonTitle: 'Alternativa ao OpenAI Skydive para Mac',
     comparisonIntro: 'Compare o OpenSkydive com o OpenAI Skydive no Mac. Teste a demonstração, veja o que funciona offline e compile o app em SwiftUI.',
     choice: 'Se você já tem o Skydive no ChatGPT, pode começar por lá. Com o OpenSkydive, você pode revisar o código, compilar o app para Mac e usar sua própria chave do OpenRouter. Para mudar uma instrução sem compartilhar a janela, use a demonstração no navegador.',
@@ -406,7 +406,7 @@ export const copy = {
   },
   it: {
     magx: ['Il tuo agente sa usare un computer. E un iPhone?', 'Un accessorio magnetico che permette all’IA di controllare un vero iPhone senza jailbreak.', 'Scopri come funziona'],
-    magxShort: ['L’IA usa un iPhone?', 'Accessorio magnetico, niente jailbreak.', 'Come funziona'],
+    magxShort: ['La tua IA usa l’iPhone?', 'Attacco magnetico, senza jailbreak.', 'Scopri come'],
     comparisonTitle: 'Alternativa a OpenAI Skydive per Mac',
     comparisonIntro: 'Confronta OpenSkydive e OpenAI Skydive su Mac. Prova la demo, scopri cosa funziona offline e compila l’app in SwiftUI.',
     choice: 'Se hai già Skydive in ChatGPT, puoi iniziare da lì. Con OpenSkydive puoi esaminare il codice, compilare l’app per Mac e usare la tua chiave OpenRouter. Nella demo puoi cambiare istruzione senza condividere una finestra.',
@@ -451,7 +451,7 @@ export const copy = {
   },
   nl: {
     magx: ['Je agent kan een computer bedienen. En een iPhone?', 'Met dit magnetische accessoire bestuurt AI een echte iPhone, zonder jailbreak.', 'Zo werkt het'],
-    magxShort: ['AI op je iPhone?', 'Magnetisch accessoire. Geen jailbreak.', 'Zo werkt het'],
+    magxShort: ['Je AI bedient je iPhone?', 'Klik ’m erop. Geen jailbreak nodig.', 'Zo werkt het'],
     comparisonTitle: 'Alternatief voor OpenAI Skydive op de Mac',
     comparisonIntro: 'Vergelijk OpenSkydive en OpenAI Skydive op de Mac. Probeer de demo, bekijk wat offline werkt en bouw de SwiftUI-app zelf.',
     choice: 'Heb je al toegang tot Skydive in ChatGPT? Dan kun je daar direct beginnen. Met OpenSkydive kun je de code bekijken, de Mac-app zelf bouwen en je eigen OpenRouter-sleutel gebruiken. Probeer in de browser een opdracht te wijzigen zonder een venster te delen.',
@@ -496,7 +496,7 @@ export const copy = {
   },
   id: {
     magx: ['Agen AI Anda bisa menggunakan komputer. Bagaimana dengan iPhone?', 'Aksesori magnetis yang memungkinkan AI mengendalikan iPhone sungguhan tanpa jailbreak.', 'Lihat cara kerjanya'],
-    magxShort: ['AI bisa pakai iPhone?', 'Aksesori magnetis tanpa jailbreak.', 'Lihat caranya'],
+    magxShort: ['AI bisa kendalikan iPhone?', 'Cukup tempel. Tanpa jailbreak.', 'Lihat caranya'],
     comparisonTitle: 'Alternatif OpenAI Skydive untuk Mac',
     comparisonIntro: 'Bandingkan OpenSkydive dengan OpenAI Skydive di Mac. Coba demo, lihat fitur yang berjalan luring, dan bangun aplikasi SwiftUI dari kode sumber.',
     choice: 'Jika Skydive tersedia di ChatGPT Anda, mulailah di sana. Pilih OpenSkydive untuk memeriksa kode, membangun aplikasi Mac sendiri, atau memakai kunci OpenRouter Anda. Di browser, Anda bisa mengubah instruksi tanpa membagikan jendela.',
@@ -541,7 +541,7 @@ export const copy = {
   },
   vi: {
     magx: ['Trợ lý AI đã biết dùng máy tính. Còn iPhone thì sao?', 'Phụ kiện từ tính giúp AI điều khiển iPhone thật mà không cần jailbreak.', 'Xem cách hoạt động'],
-    magxShort: ['AI dùng được iPhone?', 'Phụ kiện từ tính, không cần jailbreak.', 'Xem cách làm'],
+    magxShort: ['AI điều khiển iPhone thật?', 'Gắn sau máy, không cần jailbreak.', 'Xem cách làm'],
     comparisonTitle: 'Giải pháp thay thế OpenAI Skydive trên Mac',
     comparisonIntro: 'So sánh OpenSkydive với OpenAI Skydive trên Mac. Dùng thử trên trình duyệt, xem tính năng ngoại tuyến và biên dịch ứng dụng SwiftUI từ mã nguồn.',
     choice: 'Nếu đã có Skydive trong ChatGPT, bạn có thể bắt đầu ngay ở đó. Hãy chọn OpenSkydive nếu muốn xem mã nguồn, tự biên dịch ứng dụng Mac hoặc dùng khóa OpenRouter riêng. Bạn có thể thử đổi lệnh giữa chừng trên trình duyệt mà không cần chia sẻ cửa sổ.',
@@ -586,7 +586,7 @@ export const copy = {
   },
   tr: {
     magx: ['Yapay zekâ ajanınız bilgisayar kullanabiliyor. Peki ya iPhone?', 'Yapay zekânın gerçek bir iPhone’u kontrol etmesini sağlayan manyetik aksesuar. Jailbreak gerekmez.', 'Nasıl çalıştığını görün'],
-    magxShort: ['Yapay zekâ iPhone kullanır mı?', 'Manyetik aksesuar. Jailbreak gerekmez.', 'Nasıl çalışır?'],
+    magxShort: ['iPhone’u yapay zekâ yönetsin', 'Manyetik aparat. Jailbreak yok.', 'Nasıl çalışır?'],
     comparisonTitle: 'Mac için OpenAI Skydive alternatifi',
     comparisonIntro: 'Mac’te OpenSkydive ile OpenAI Skydive’ı karşılaştırın. Demoyu deneyin, çevrimdışı özellikleri inceleyin ve SwiftUI uygulamasını derleyin.',
     choice: 'ChatGPT’de Skydive erişiminiz varsa doğrudan orada başlayabilirsiniz. Kodu incelemek, Mac uygulamasını derlemek veya kendi OpenRouter anahtarınızı kullanmak için OpenSkydive’ı seçin. Tarayıcıda pencere paylaşmadan komutunuzu değiştirebilirsiniz.',
@@ -631,7 +631,7 @@ export const copy = {
   },
   ru: {
     magx: ['Ваш ИИ-агент умеет работать за компьютером. А на iPhone?', 'Магнитный аксессуар позволяет ИИ управлять настоящим iPhone без джейлбрейка.', 'Как это работает'],
-    magxShort: ['ИИ управляет iPhone?', 'Магнитный аксессуар без джейлбрейка.', 'Как это работает'],
+    magxShort: ['ИИ управляет вашим iPhone?', 'Магнитный модуль, без взлома.', 'Как это работает'],
     comparisonTitle: 'Альтернатива OpenAI Skydive для Mac',
     comparisonIntro: 'Сравните OpenSkydive и OpenAI Skydive на Mac. Попробуйте демо в браузере, узнайте, что работает без сети, и соберите приложение на SwiftUI.',
     choice: 'Если у вас уже есть Skydive в ChatGPT, начните там. OpenSkydive подойдёт, если вы хотите изучить код, собрать приложение для Mac или использовать свой ключ OpenRouter. В браузере можно изменить команду на ходу без доступа к окнам.',
@@ -676,7 +676,7 @@ export const copy = {
   },
   ar: {
     magx: ['وكيلك الذكي يجيد استخدام الكمبيوتر. فماذا عن iPhone؟', 'ملحق مغناطيسي يتيح للذكاء الاصطناعي التحكم في iPhone حقيقي دون كسر الحماية.', 'اكتشف كيف يعمل'],
-    magxShort: ['هل يتحكم الذكاء الاصطناعي في iPhone؟', 'ملحق مغناطيسي بلا كسر للحماية.', 'اكتشف كيف'],
+    magxShort: ['هل يتحكم وكيلك في iPhone؟', 'ثبّته مغناطيسيًا دون كسر الحماية.', 'اكتشف كيف'],
     comparisonTitle: 'بديل OpenAI Skydive على Mac',
     comparisonIntro: 'قارن بين OpenSkydive وOpenAI Skydive على Mac. جرّب العرض في المتصفح وتعرّف على ما يعمل دون اتصال وكيفية بناء تطبيق SwiftUI من المصدر.',
     choice: 'إذا كان Skydive متاحًا لك في ChatGPT فيمكنك البدء من هناك. اختر OpenSkydive إذا أردت مراجعة الشفرة أو بناء تطبيق Mac بنفسك أو استخدام مفتاح OpenRouter الخاص بك. جرّب تغيير التعليمات في المتصفح دون مشاركة أي نافذة.',

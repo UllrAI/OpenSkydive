@@ -78,7 +78,7 @@ for (const [url, doc] of pages) {
   const promos = doc.querySelectorAll('a[href^="https://magxai.com/"]')
   assert.equal(promos.length, type === 'home' ? 2 : 0, url)
   for (const [index, promo] of promos.entries()) {
-    const variant = index === 0 ? 'c' : 'd'
+    const variant = index === 0 ? 'c' : 'e'
     assert(promo.classList.contains(index === 0 ? 'magx-full' : 'magx-short'), url)
     assert(promo.closest('.hero'), url)
     assert.equal(promo.querySelector('img').getAttribute('src'), '/magxai-device.webp', url)
