@@ -140,9 +140,9 @@ function renderPage(locale, page) {
         </div>
         <div class="requirements"><a class="mac-preview" href="${preview.href}" ${event('release-open')}>${preview.textContent}</a> <span dir="ltr">Apple silicon · macOS 14+</span></div>
         <a class="magx" href="${magx}" target="_blank" rel="sponsored noopener" ${event('magxai-click')} data-umami-event-placement="hero">
-          <img src="/magxai.svg" alt="" width="36" height="36">
+          <img src="/magxai-device.webp" alt="" width="66" height="88">
           <span><strong>${ui.magx[0]}</strong><bdi>MagX AI</bdi> · ${ui.magx[1]}</span>
-          <span aria-hidden="true">↗</span>
+          <small lang="en">Sponsor</small><span aria-hidden="true">↗</span>
         </a>
       </div>
     </div>

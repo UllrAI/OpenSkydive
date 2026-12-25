@@ -80,6 +80,10 @@ for (const [url, doc] of pages) {
   if (type === 'home') {
     const promo = promos[0]
     assert(promo.closest('.hero'), url)
+    assert.equal(promo.querySelector('img').getAttribute('src'), '/magxai-device.webp', url)
+    assert.equal(promo.querySelector('small').textContent, 'Sponsor', url)
+    assert.equal(promo.getAttribute('target'), '_blank', url)
+    assert.equal(promo.getAttribute('rel'), 'sponsored noopener', url)
     assert.equal(promo.dataset.umamiEvent, 'magxai-click', url)
     assert.equal(promo.dataset.umamiEventPlacement, 'hero', url)
     const target = new URL(promo.href)
