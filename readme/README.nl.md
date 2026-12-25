@@ -29,13 +29,13 @@ Het Engelstalige prototype werkt met voorbeeldgegevens. Je hebt geen account of 
 | **De donkere modus vinden** | **Een e-mail opstellen** |
 | ![De donkere modus vinden](../docs/assets/appearance.webp) | ![Een e-mail opstellen](../docs/assets/mail.webp) |
 
-Klik op de vleugel en typ Engelse trefwoorden. Probeer `bars` en daarna `right` in de grafiek, `dark` in de instellingen of `draft` en daarna `gear` in Mail. Spraakinvoer wordt gesimuleerd.
+Klik op de vleugel en typ Engelse trefwoorden. Probeer `bars below` en daarna `right` in de grafiek, `dark` in de instellingen of `draft` en daarna `gear` in Mail. Spraakinvoer wordt gesimuleerd.
 
 Beweeg de aanwijzer naar het werkvenster om te pauzeren. Kies **Resume** om verder te gaan of **Stop** om te stoppen. Bij een leeg invoerveld kun je ook binnen één seconde twee keer op **Esc** drukken.
 
 ## Wat is het verschil met OpenAI Skydive?
 
-Met jouw toestemming kan [OpenAI Skydive](https://openai.com/index/meet-skydive/) meekijken op je scherm en apps op de Mac bedienen. Van OpenSkydive zijn de broncode van het webprototype, de SwiftUI-ontwerpen en de architectuur openbaar. Zo kun je elke stap bekijken. [Vergelijk de functies](../docs/skydive.md)
+[OpenAI Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) werkt in de desktopapp van ChatGPT op Windows en vanaf macOS 26. OpenSkydive is een onafhankelijk project. Voor de native preview heb je een Mac met Apple silicon en macOS 14 of hoger nodig. Op Windows kun je de browserdemo met voorbeeldgegevens proberen. [Vergelijk de functies](../docs/skydive.md)
 
 | Functie | Nu in de browser | Mac-preview |
 | --- | --- | --- |

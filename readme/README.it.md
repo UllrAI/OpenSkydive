@@ -29,13 +29,13 @@ Il prototipo usa dati di esempio e ha un’interfaccia in inglese. Non richiede 
 | **Trova la modalità scura** | **Scrivi un’email** |
 | ![Trova la modalità scura](../docs/assets/appearance.webp) | ![Scrivi un’email](../docs/assets/mail.webp) |
 
-Fai clic sull’ala e digita le parole chiave in inglese. Prova `bars` e poi `right` nel grafico, `dark` nelle impostazioni oppure `draft` e poi `gear` in Mail. La voce è simulata.
+Fai clic sull’ala e digita le parole chiave in inglese. Prova `bars below` e poi `right` nel grafico, `dark` nelle impostazioni oppure `draft` e poi `gear` in Mail. La voce è simulata.
 
 Sposta il puntatore nella finestra di lavoro per mettere in pausa. **Resume** riprende il lavoro e **Stop** lo interrompe. Con il campo vuoto puoi anche premere **Esc** due volte in un secondo.
 
 ## Che differenza c’è rispetto a OpenAI Skydive?
 
-Con il tuo consenso, [OpenAI Skydive](https://openai.com/index/meet-skydive/) può vedere lo schermo e usare le app del Mac. OpenSkydive mette a disposizione il codice del prototipo web, le schermate in SwiftUI e l’architettura per esaminare come viene eseguito ogni passaggio. [Confronta le funzionalità](../docs/skydive.md)
+[OpenAI Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) funziona nell’app desktop di ChatGPT per Windows e macOS 26 o versioni successive. OpenSkydive è un progetto indipendente. L’anteprima nativa richiede un Mac con chip Apple e macOS 14 o successivo. Su Windows puoi provare la demo nel browser con dati di esempio. [Confronta le funzionalità](../docs/skydive.md)
 
 | Funzione | Prototipo web | Anteprima Mac |
 | --- | --- | --- |

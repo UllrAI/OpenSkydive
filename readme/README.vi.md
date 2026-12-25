@@ -29,13 +29,13 @@ Bản thử bằng tiếng Anh sử dụng dữ liệu mẫu, không cần tài 
 | **Tìm chế độ tối** | **Soạn email** |
 | ![Tìm chế độ tối](../docs/assets/appearance.webp) | ![Soạn email](../docs/assets/mail.webp) |
 
-Bấm biểu tượng cánh rồi nhập từ khóa tiếng Anh. Thử `bars` rồi `right` cho biểu đồ, `dark` cho giao diện hoặc `draft` rồi `gear` cho thư. Giọng nói chỉ là mô phỏng.
+Bấm biểu tượng cánh rồi nhập từ khóa tiếng Anh. Thử `bars below` rồi `right` cho biểu đồ, `dark` cho giao diện hoặc `draft` rồi `gear` cho thư. Giọng nói chỉ là mô phỏng.
 
 Di chuyển con trỏ vào cửa sổ làm việc để tạm dừng. Chọn **Resume** để tiếp tục hoặc **Stop** để kết thúc. Khi ô nhập trống, bạn cũng có thể nhấn **Esc** hai lần trong một giây.
 
 ## OpenSkydive khác OpenAI Skydive ở điểm nào?
 
-Khi bạn cho phép, [OpenAI Skydive](https://openai.com/index/meet-skydive/) có thể xem màn hình và thao tác trong các ứng dụng trên Mac. Với OpenSkydive, bạn có thể thử ba tác vụ trên trình duyệt và xem mã nguồn giao diện SwiftUI cùng thiết kế kiến trúc. [OpenAI Skydive ↔ OpenSkydive](../docs/skydive.md)
+[OpenAI Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) hoạt động trong ứng dụng ChatGPT trên Windows và macOS 26 trở lên. OpenSkydive là dự án độc lập. Bản xem trước yêu cầu máy Mac dùng chip Apple chạy macOS 14 trở lên. Trên Windows, bạn có thể dùng thử trong trình duyệt với dữ liệu mẫu. [OpenAI Skydive ↔ OpenSkydive](../docs/skydive.md)
 
 | Tính năng | Bản thử trên web | Bản xem trước cho Mac |
 | --- | --- | --- |

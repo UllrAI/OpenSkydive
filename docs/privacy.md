@@ -6,6 +6,8 @@ The [web experience](index.html) runs static examples. It does not request scree
 
 The HTTPS site at `openskydive.run` uses Umami at `track.ullrai.com` for pageviews and clicks on the GitHub star, source, demo and release links. A click records the page type and language. A visit to GitHub does not confirm a star or download. Umami receives page and referrer information, screen dimensions and browser language. Query strings and fragments are excluded and the tracker respects Do Not Track. We do not instrument typed instructions, capture draft content or send task events. GitHub Pages and local copies skip the tracker entirely.
 
+The MagX AI sponsor link also records impressions and clicks, including the placement and the visible desktop or mobile variant. Its destination URL identifies OpenSkydive and the variant for referral measurement.
+
 The main website also loads Google AdSense. Your browser sends Google the page URL and your IP address. Google may read or set cookies for advertising and measurement. See [how Google uses information from partner sites](https://policies.google.com/technologies/partner-sites) and [manage your ad preferences](https://myadcenter.google.com/). GitHub Pages and the offline demo do not load AdSense.
 
 ## Mac preview 0.1

@@ -43,7 +43,7 @@ open Build/OpenSkydive.app
 
 ### 中途接管
 
-点击羽翼图标，用英文关键词操作当前示例。图表里先输入 `bars`，再输入 `right`，外观用 `dark`，邮件先用 `draft` 再用 `gear`。语音状态为模拟，网页不会录音。
+点击羽翼图标，用英文关键词操作当前示例。图表里先输入 `bars below`，再输入 `right`，外观用 `dark`，邮件先用 `draft` 再用 `gear`。语音状态为模拟，网页不会录音。
 
 执行中把指针移进工作窗口即可接管。点 **Resume** 继续，点 **Stop** 结束。输入框为空时，一秒内连按两次 **Esc** 也能停止。
 
@@ -59,7 +59,7 @@ open docs/index.html  # macOS
 
 ## 和 OpenAI Skydive 有什么联系？
 
-[OpenAI Skydive](https://openai.com/index/meet-skydive/) 支持通过语音或文字操作 Mac，并在执行过程中改变方向。图表和深色模式两个场景取自 [Mac 使用指南](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)。[调研笔记](../docs/skydive.md)记录了官方交互、实机报道与我们的设计取舍。
+[OpenAI Skydive](https://openai.com/index/meet-skydive/) 可在 Windows 和 macOS 26 及以上版本的 ChatGPT 桌面应用中使用。OpenSkydive 由 UllrAI 独立开发，原生预览版适用于运行 macOS 14 及以上版本的 Apple 芯片 Mac。Windows 用户可以在浏览器里用示例数据体验三个任务。 图表和深色模式示例参考了 [OpenAI 使用指南](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)。[调研笔记](../docs/skydive.md)记录了官方交互、实机报道与我们的设计取舍。
 
 | 能力 | 当前网页 | Mac 预览版 |
 | --- | --- | --- |

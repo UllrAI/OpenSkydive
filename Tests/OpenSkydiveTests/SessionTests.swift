@@ -5,6 +5,22 @@ import Testing
 
 @MainActor
 struct SessionTests {
+    @Test func practiceEditsKeepUnchangedProperties() {
+        let session = Session()
+        session.sample = true
+        session.submit("right")
+        #expect(!session.bars && session.legend == .right)
+        session.submit("bars")
+        #expect(session.bars && session.legend == .right)
+        session.submit("Where is the line chart?")
+        #expect(session.highlighting && session.bars && session.legend == .right)
+        session.submit("换一下折线图")
+        #expect(!session.bars && session.legend == .right)
+        session.submit("bars below")
+        session.submit("line")
+        #expect(!session.bars && session.legend == .right && session.phase == .result)
+    }
+
     @Test func correctionWins() async throws {
         let session = Session()
         session.sample = true

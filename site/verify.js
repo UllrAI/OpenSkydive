@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { parseHTML } from 'linkedom'
+import { DOMParser, parseHTML } from 'linkedom'
 import { copy } from './content.js'
 
 const origin = 'https://openskydive.run'
@@ -10,7 +10,10 @@ const read = file => readFileSync('dist' + file, 'utf8')
 const adScript = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
 const publisher = read('/ads.txt').match(/^google\.com, (pub-\d+), DIRECT,/m)[1]
 const adUrl = `${adScript}?client=ca-${publisher}`
-const urls = [...read('/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1])
+const sitemap = new DOMParser().parseFromString(read('/sitemap.xml'), 'application/xml')
+const entries = [...sitemap.querySelectorAll('url')]
+const urls = entries.map(entry => entry.querySelector('loc').textContent)
+const modified = new Map(entries.map((entry, i) => [urls[i], entry.querySelector('lastmod').textContent]))
 const locales = Object.keys(copy)
 const pages = new Map(urls.map(url => {
   const {pathname} = new URL(url)
@@ -63,6 +66,11 @@ for (const [url, doc] of pages) {
   const description = doc.querySelector('meta[name=description]').content
   const schema = JSON.parse(doc.querySelector('[type="application/ld+json"]').textContent)
   const type = doc.body.className
+  const date = modified.get(url)
+  assert.match(date, /^\d{4}-\d{2}-\d{2}$/, url)
+  assert.equal(new Date(date).toISOString().slice(0, 10), date, url)
+  assert.equal(schema.dateModified, date, url)
+  assert.equal(doc.querySelector(`time[datetime="${date}"]`)?.textContent, date, url)
   assert(url.startsWith(origin + '/') && url.endsWith('/'), url)
   assert(doc.title && description && lang && !doc.querySelector('meta[name=robots]'), url)
   assert.equal(doc.querySelectorAll('h1').length, 1, url)
@@ -101,6 +109,8 @@ for (const [url, doc] of pages) {
     assert(doc.querySelector('.sky'), url)
     assert(doc.querySelector('.hero .native-label').textContent.includes('NATIVE macOS'), url)
     assert(doc.querySelector('.native dl').textContent.includes('OpenRouter'), url)
+    assert(doc.querySelector('#source').textContent.includes('docs/index.html'), url)
+    assert(doc.querySelector('#faq').textContent.includes('Windows'), url)
     const [star, demo] = doc.querySelectorAll('.hero .buttons a')
     assert.equal(star.href, 'https://github.com/UllrAI/OpenSkydive', url)
     assert.equal(star.textContent, copy[new URL(url).pathname.split('/')[1] || 'en'].star, url)
@@ -112,12 +122,23 @@ for (const [url, doc] of pages) {
     assert(doc.querySelector('h1').textContent.startsWith('OpenSkydive '), url)
     if (lang === 'en') assert.equal(doc.querySelector('h1 .positioning').textContent, 'An open-source alternative to OpenAI Skydive')
   }
+  if (type !== 'demo') {
+    assert(doc.querySelector('#source .source-summary').textContent.includes('Apache 2.0'), url)
+    for (const path of ['', '/tree/main/Sources/OpenSkydive', '/blob/main/docs/prototype.js']) {
+      assert(doc.querySelector(`#source [data-umami-event="source-open"][href="${schema.mainEntity.codeRepository}${path}"]`), url)
+    }
+    assert(doc.querySelector('main a[href="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"]'), url)
+  } else {
+    const chart = doc.querySelector('.instructions p').textContent
+    for (const keyword of ['bars below', 'right', 'line']) assert(chart.includes(keyword), url)
+  }
   if (type === 'compare') {
     assert(doc.querySelector('h1').textContent.includes('OpenSkydive'), url)
     assert(doc.querySelector('h1').textContent.includes('OpenAI Skydive'), url)
     assert.equal(doc.querySelectorAll('tbody tr').length, 8, url)
-    assert(doc.querySelector('#source .source-summary').textContent.includes('Apache 2.0'), url)
-    assert(doc.querySelector('#source [data-umami-event="source-open"]').href.endsWith('/Sources/OpenSkydive'), url)
+    const [official, , native] = doc.querySelectorAll('tbody tr:first-child td')
+    assert.equal(official.textContent, 'Windows · macOS 26+', url)
+    assert.equal(native.textContent, 'Apple silicon · macOS 14+', url)
     assert(doc.querySelector('pre code').textContent.includes('Scripts/package-app.sh'), url)
     assert(existsSync('dist' + doc.querySelector('video').getAttribute('poster')), url)
   } else {

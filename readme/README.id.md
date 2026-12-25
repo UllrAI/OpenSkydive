@@ -29,13 +29,13 @@ Demo berbahasa Inggris ini memakai data contoh tanpa akun atau kunci API. Demo t
 | **Cari mode gelap** | **Tulis draf email** |
 | ![Cari mode gelap](../docs/assets/appearance.webp) | ![Tulis draf email](../docs/assets/mail.webp) |
 
-Klik ikon sayap dan masukkan kata kunci bahasa Inggris. Coba `bars` lalu `right` untuk grafik, `dark` untuk tampilan, atau `draft` lalu `gear` untuk email. Masukan suara hanya simulasi.
+Klik ikon sayap dan masukkan kata kunci bahasa Inggris. Coba `bars below` lalu `right` untuk grafik, `dark` untuk tampilan, atau `draft` lalu `gear` untuk email. Masukan suara hanya simulasi.
 
 Arahkan penunjuk ke jendela kerja untuk menjeda tugas. Pilih **Resume** untuk melanjutkan atau **Stop** untuk berhenti. Saat kolom kosong, Anda juga bisa menekan **Esc** dua kali dalam satu detik.
 
 ## Apa bedanya dengan OpenAI Skydive?
 
-Dengan izin Anda, [OpenAI Skydive](https://openai.com/index/meet-skydive/) dapat melihat layar dan mengoperasikan aplikasi Mac. OpenSkydive menyediakan demo di peramban, kode desain SwiftUI, dan rancangan arsitektur yang bisa Anda pelajari. [OpenAI Skydive ↔ OpenSkydive](../docs/skydive.md)
+[OpenAI Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) tersedia di aplikasi desktop ChatGPT untuk Windows dan macOS 26 atau lebih baru. OpenSkydive adalah proyek independen. Pratinjau aplikasi asli memerlukan Mac dengan Apple silicon dan macOS 14 atau lebih baru. Di Windows, Anda dapat mencoba demo di peramban dengan data contoh. [OpenAI Skydive ↔ OpenSkydive](../docs/skydive.md)
 
 | Fitur | Demo di peramban | Pratinjau Mac |
 | --- | --- | --- |

@@ -38,7 +38,7 @@ open Build/OpenSkydive.app
 - **[找到深色模式](https://openskydive.run/zh-tw/demo/?task=theme#workspace)** · 先看設定的位置，再請助理切換外觀，或自己點選。
 - **[撰寫郵件](https://openskydive.run/zh-tw/demo/?task=mail#workspace)** · 把備忘錄裡的拍攝計畫寫成郵件，只保留集合時間和器材清單，再檢查草稿。
 
-點選羽翼圖示，輸入英文關鍵字。圖表先輸入 `bars` 再輸入 `right`，外觀用 `dark`，郵件先用 `draft` 再用 `gear`。語音僅為模擬，不會錄音。
+點選羽翼圖示，輸入英文關鍵字。圖表先輸入 `bars below` 再輸入 `right`，外觀用 `dark`，郵件先用 `draft` 再用 `gear`。語音僅為模擬，不會錄音。
 
 執行時將滑鼠移進工作視窗即可接手。按 **Resume** 繼續，按 **Stop** 結束。輸入框為空時，一秒內連按兩次 **Esc** 也能停止。
 
@@ -54,7 +54,7 @@ open docs/index.html  # macOS
 
 ## 和 OpenAI Skydive 有什麼關係？
 
-[OpenAI Skydive](https://openai.com/index/meet-skydive/) 支援用語音或文字操作 Mac，也能在操作途中改變方向。圖表與深色模式兩個情境取自 [Mac 使用指南](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)。[研究筆記](../docs/skydive.md)整理了官方操作流程、現場報導和我們的設計考量。
+[OpenAI Skydive](https://openai.com/index/meet-skydive/) 可在 Windows 和 macOS 26 以上版本的 ChatGPT 桌面應用程式中使用。OpenSkydive 由 UllrAI 獨立開發，原生預覽版適用於搭載 Apple 晶片且執行 macOS 14 以上版本的 Mac。Windows 使用者可在瀏覽器中用範例資料體驗三項任務。 圖表與深色模式情境參考了 [OpenAI 使用指南](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)。[研究筆記](../docs/skydive.md)整理了官方操作流程、現場報導和我們的設計考量。
 
 | 功能 | 目前的網頁 | Mac 預覽版 |
 | --- | --- | --- |

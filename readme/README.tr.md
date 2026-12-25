@@ -29,13 +29,13 @@ Grafik türünü nereden değiştireceğinizi sorun. Asistan düğmeyi göstersi
 | **Koyu modu bulun** | **E-posta hazırlayın** |
 | ![Koyu modu bulun](../docs/assets/appearance.webp) | ![E-posta hazırlayın](../docs/assets/mail.webp) |
 
-Kanat simgesine tıklayıp İngilizce anahtar kelimeler girin. Grafik için `bars` ardından `right`, görünüm için `dark`, e-posta için `draft` ardından `gear` yazın. Sesli giriş simüle edilir.
+Kanat simgesine tıklayıp İngilizce anahtar kelimeler girin. Grafik için `bars below` ardından `right`, görünüm için `dark`, e-posta için `draft` ardından `gear` yazın. Sesli giriş simüle edilir.
 
 Duraklatmak için işaretçiyi çalışma penceresine taşıyın. Devam etmek için **Resume**, bitirmek için **Stop** düğmesine basın. Alan boşken bir saniye içinde iki kez **Esc** tuşuna da basabilirsiniz.
 
 ## OpenSkydive ile OpenAI Skydive arasındaki fark nedir?
 
-[OpenAI Skydive](https://openai.com/index/meet-skydive/) izninizle Mac ekranını görüp uygulamaları yönetebilir. OpenSkydive projesinde tarayıcı demosunu deneyebilir, SwiftUI tasarımlarının kodunu ve mimariyi inceleyebilirsiniz. [OpenAI Skydive ↔ OpenSkydive](../docs/skydive.md)
+[OpenAI Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows), Windows ve macOS 26 veya üzeri sürümlerde ChatGPT masaüstü uygulamasında çalışır. OpenSkydive bağımsız bir projedir. Yerel önizleme için Apple çipli ve macOS 14 veya üzeri bir Mac gerekir. Windows’ta tarayıcı demosunu örnek verilerle deneyebilirsiniz. [OpenAI Skydive ↔ OpenSkydive](../docs/skydive.md)
 
 | Özellik | Tarayıcı demosu | Mac önizlemesi |
 | --- | --- | --- |

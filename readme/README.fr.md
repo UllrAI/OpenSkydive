@@ -29,13 +29,13 @@ Le prototype en anglais utilise des exemples intégrés. Vous n’avez besoin ni
 | **Trouver le mode sombre** | **Préparer un e-mail** |
 | ![Trouver le mode sombre](../docs/assets/appearance.webp) | ![Préparer un e-mail](../docs/assets/mail.webp) |
 
-Cliquez sur l’aile et tapez les mots-clés anglais. Essayez `bars` puis `right` dans le graphique, `dark` dans les réglages ou `draft` puis `gear` dans Mail. La saisie vocale est simulée.
+Cliquez sur l’aile et tapez les mots-clés anglais. Essayez `bars below` puis `right` dans le graphique, `dark` dans les réglages ou `draft` puis `gear` dans Mail. La saisie vocale est simulée.
 
 Placez le pointeur dans la fenêtre de travail pour suspendre la tâche. **Resume** la reprend et **Stop** l’arrête. Si le champ est vide, deux pressions sur **Échap** en une seconde l’arrêtent aussi.
 
 ## Quelle différence avec OpenAI Skydive ?
 
-Avec votre accord, [OpenAI Skydive](https://openai.com/index/meet-skydive/) peut voir votre écran et agir dans les apps du Mac. OpenSkydive publie le code du prototype web, les maquettes SwiftUI et les choix d’architecture. Vous pouvez examiner le déroulement de chaque action. [Comparer les fonctionnalités](../docs/skydive.md)
+[OpenAI Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) fonctionne dans l’application de bureau ChatGPT sous Windows et à partir de macOS 26. OpenSkydive est un projet indépendant. Sa version préliminaire nécessite un Mac avec puce Apple sous macOS 14 ou ultérieur. Sous Windows, essayez la démo dans le navigateur avec des données fictives. [Comparer les fonctionnalités](../docs/skydive.md)
 
 | Fonction | Dans le navigateur | Aperçu Mac |
 | --- | --- | --- |

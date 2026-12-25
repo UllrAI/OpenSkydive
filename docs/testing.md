@@ -10,7 +10,9 @@ Open [index.html](index.html) locally with networking disabled. Reload between i
 | --- | --- | --- |
 | Guidance | Open Edit a chart. Clear with ×, show again, type “clear”. | Only the annotation disappears. The line chart stays intact. |
 | Revision | Set Deliberate. Request bars with legend below, then type “right” before the wait ends. Wait six seconds. | Bars remain and the legend stays right. No late move below. |
-| Completion | Repeat with Fast and wait two seconds. | Legend settles below. Try moving it right and back. |
+| Independent changes | On a fresh chart type “right”, then choose Use bars. Ask “where”, clear and show the pointer. Type “line”. | Only the legend moves on the first command. Guidance preserves the bars. The line chart returns with the legend still on the right. |
+| Cancel a pending edit | With the legend on the right, type “bars below” and then “line”. Wait six seconds. | The line chart and right-hand legend survive the cancelled timer. |
+| Completion | Choose Fast, request bars with the legend below and wait two seconds. | Legend settles below. Try moving it right and back. |
 | Takeover | During a change move into the app or choose Take over. Wait, then Resume. | Paused work stays still until resumed. Stop while paused also cancels the pending step. |
 | Input | Drag the icon to a corner. Expand, disconnect with the waveform and reconnect with the mic. Try ⌘D and ⌃Space if the OS allows. | The anchor and task survive mode changes. Minimize pauses active work. |
 | Stop | During a change press Stop or Esc twice in a second outside the text draft. | No pending action runs. Listening stays available. An unsent input draft consumes the first Esc. |

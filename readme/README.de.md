@@ -29,13 +29,13 @@ Der englischsprachige Prototyp verwendet Beispieldaten. Du brauchst weder ein Ko
 | **Dunkelmodus finden** | **E-Mail entwerfen** |
 | ![Dunkelmodus finden](../docs/assets/appearance.webp) | ![E-Mail entwerfen](../docs/assets/mail.webp) |
 
-Klicke auf den Flügel und tippe englische Stichwörter ein. Probiere `bars` und dann `right` im Diagramm, `dark` in den Einstellungen oder `draft` und dann `gear` in Mail. Die Spracheingabe ist simuliert.
+Klicke auf den Flügel und tippe englische Stichwörter ein. Probiere `bars below` und dann `right` im Diagramm, `dark` in den Einstellungen oder `draft` und dann `gear` in Mail. Die Spracheingabe ist simuliert.
 
 Bewege den Zeiger ins Arbeitsfenster, um zu pausieren. **Resume** setzt die Aufgabe fort, **Stop** beendet sie. Bei leerem Eingabefeld kannst du auch zweimal innerhalb einer Sekunde **Esc** drücken.
 
 ## Wie unterscheidet sich OpenSkydive von OpenAI Skydive?
 
-Mit deiner Erlaubnis kann [OpenAI Skydive](https://openai.com/index/meet-skydive/) den Bildschirminhalt erfassen und Mac-Apps bedienen. Bei OpenSkydive kannst du heute den Browserprototyp ausprobieren und den Quellcode der SwiftUI-Entwürfe sowie die Architektur einsehen. [Funktionen vergleichen](../docs/skydive.md)
+[OpenAI Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) läuft in der ChatGPT-Desktop-App unter Windows und ab macOS 26. Die native Vorschau des unabhängigen Projekts OpenSkydive benötigt einen Mac mit Apple-Chip und macOS 14 oder neuer. Unter Windows kannst du die Browser-Demo mit Beispieldaten ausprobieren. [Funktionen vergleichen](../docs/skydive.md)
 
 | Funktion | Heute im Browser | Mac-Vorschau |
 | --- | --- | --- |

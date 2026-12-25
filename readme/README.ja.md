@@ -38,7 +38,7 @@ open Build/OpenSkydive.app
 - **[ダークモードを探す](https://openskydive.run/ja/demo/?task=theme#workspace)** · 設定の場所を確認して、自分でクリックするか、切り替えを頼みます。
 - **[メールを下書き](https://openskydive.run/ja/demo/?task=mail#workspace)** · 撮影メモをメールにまとめ、集合時間と機材だけを残して確認します。
 
-翼のアイコンを押して英語のキーワードを入力します。グラフでは `bars` の後に `right`、外観では `dark`、メールでは `draft` の後に `gear` を試してください。音声は模擬表示で、録音はしません。
+翼のアイコンを押して英語のキーワードを入力します。グラフでは `bars below` の後に `right`、外観では `dark`、メールでは `draft` の後に `gear` を試してください。音声は模擬表示で、録音はしません。
 
 操作中にポインタを作業ウインドウに移すと一時停止します。**Resume** で再開、**Stop** で終了します。入力欄が空なら 1 秒以内に **Esc** を 2 回押しても停止できます。
 
@@ -54,7 +54,7 @@ open docs/index.html  # macOS
 
 ## OpenAI Skydive との関係
 
-[OpenAI Skydive](https://openai.com/index/meet-skydive/) では、音声や文字で Mac を操作し、途中で指示を変更できます。グラフとダークモードの例は [Mac 向けガイド](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) を参考にしました。[調査メモ](../docs/skydive.md)に、観察した挙動と独自の設計判断をまとめています。
+[OpenAI Skydive](https://openai.com/index/meet-skydive/) は Windows と macOS 26 以降の ChatGPT デスクトップアプリで使えます。独立したプロジェクトである OpenSkydive のプレビュー版は、macOS 14 以降を搭載した Apple シリコンの Mac に対応します。Windows ではブラウザでサンプルデータを使って試せます。 グラフとダークモードの例は [OpenAI のガイド](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) を参考にしました。[調査メモ](../docs/skydive.md)に、観察した挙動と独自の設計判断をまとめています。
 
 | 機能 | 現在のブラウザ版 | Mac プレビュー版 |
 | --- | --- | --- |

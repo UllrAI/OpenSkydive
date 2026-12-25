@@ -611,14 +611,15 @@ final class Session {
             highlighting = true
             return finish(t("Use Chart Type above the plot.", "在图表上方的“图表类型”里切换。"))
         }
-        let change = mentions(["bar", "柱"])
-        let moveRight = mentions(["right", "右"])
-        let below = mentions(["bottom", "below", "下"])
-        guard change || moveRight || below else {
+        let useBars = command.contains(/\bbars?\b|柱/)
+        let useLines = command.contains(/\blines?\b|折线/)
+        let moveRight = command.contains(/\bright\b|右/)
+        let below = command.contains(/\b(bottom|below)\b|下方|下面|底部|下$/)
+        guard useBars || useLines || moveRight || below else {
             return finish(t("Try “Use bars and move the legend below”.", "试试“改成柱形图，图例放下方”。"))
         }
-        if change { bars = true }
-        if change && below && !moveRight {
+        if useBars || useLines { bars = useBars }
+        if useBars && below && !moveRight {
             message = t("Bars applied. Moving the legend below…", "已改为柱形图，即将移动图例…")
             refresh()
             worker = Task { [revision] in

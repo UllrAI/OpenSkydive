@@ -45,7 +45,7 @@ The browser prototype runs three built-in tasks. No account, API key, microphone
 
 ### Interrupt a task
 
-Click the wing and enter a keyword for the current task. Try `bars` then `right` for the chart, `dark` for appearance, or `draft` then `gear` for email. The browser recognizes these English commands and simulates voice input.
+Click the wing and enter a keyword for the current task. Try `bars below` then `right` for the chart, `dark` for appearance, or `draft` then `gear` for email. The browser recognizes these English commands and simulates voice input.
 
 Move into the work window during an edit to take over. Choose **Resume** to continue, or **Stop** to end the task. With the input empty, pressing **Esc** twice within a second also stops it.
 
@@ -61,7 +61,7 @@ open docs/index.html  # macOS
 
 ## How does it compare with OpenAI Skydive?
 
-[OpenAI Skydive](https://openai.com/index/meet-skydive/) lets people guide a Mac by voice or text and redirect actions in progress. We used its [Mac guide](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) to design the chart and appearance tasks. [Our research](docs/skydive.md) separates observed behavior from OpenSkydive design choices.
+[OpenAI Skydive](https://openai.com/index/meet-skydive/) runs in the ChatGPT desktop app on Windows and on Macs with macOS 26 or later. OpenSkydive is an independent project. Its native preview runs on Apple silicon with macOS 14 or later. On Windows you can try the browser demo with sample data. The chart and appearance examples follow the [OpenAI guide](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows). [Our research](docs/skydive.md) explains how we adapted them.
 
 | Capability | Browser today | Mac preview |
 | --- | --- | --- |

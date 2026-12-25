@@ -20,7 +20,9 @@ Keep GitHub Pages enabled on `main` at `/docs`. Leave the custom domain empty an
 
 ## Comparison and source guide
 
-The comparison page at each locale’s `openai-skydive/` URL includes the `#source` and `#build` sections linked from the site and READMEs. When updating a release, check the comparison date in `build.js`, the official OpenAI references and the provider and permission text in `content.js`. The platform and signing notice, source summary and release URL come from each Pages FAQ and intro.
+The comparison page at each locale’s `openai-skydive/` URL includes the `#source` and `#build` sections linked from the site and READMEs. Check the [OpenAI platform requirements](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) against the comparison table in `build.js` and the localized Pages FAQs. Keep the provider and permission text in `content.js` aligned with the preview. The home description, signing notice, source summary, offline instructions and release URL come from each Pages home.
+
+For significant changes across all translations of a page, set its `modified` date in `content.js`. The visible date, JSON-LD and sitemap use this value. Leave dates alone for routine builds and cosmetic edits.
 
 The silent `public/chart.mp4` records the 1120 × 640 browser demo at 10 fps. Choose bars with the legend below, then move the legend right before the second step completes. The native images show the actual SwiftUI Practice view rendered at 2× with the chart type highlighted, using English and Simplified Chinese. They show the offline sample with no real user data.
 

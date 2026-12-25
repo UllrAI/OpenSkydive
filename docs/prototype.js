@@ -5,6 +5,7 @@ const tasks = {
   theme: ['Where is dark mode?', 'Choose Dark in Appearance.'],
   mail: ['Email Maya the plan from Notes.', 'Use the three selected lines from Notes?']
 }
+const taskButtons = document.querySelectorAll('button[data-task]')
 const speeds = {Deliberate: 5600, Balanced: 3600, Fast: 1800}
 let task, phase, timer, voice = true, lastEscape = 0
 let resumeStep
@@ -68,7 +69,7 @@ function display(state, request, answer, actions) {
 
 function select(next) {
   task = next
-  for (const button of document.querySelectorAll('[data-task]')) {
+  for (const button of taskButtons) {
     button.setAttribute('aria-pressed', button.dataset.task === task)
   }
   el('chart').hidden = task !== 'chart'
@@ -78,6 +79,10 @@ function select(next) {
   el('input').value = ''
   el('submit').hidden = true
   lastEscape = 0
+  showGuide()
+}
+
+function showGuide() {
   const start = {
     chart: ['Use bars and move the legend below', startChart],
     theme: ['Turn on dark mode', () => appearance(true)],
@@ -93,7 +98,7 @@ function clearPointer() {
   el('workspace').classList.remove('pointing')
   const toggle = el('actions').lastElementChild
   toggle.textContent = 'Show pointer'
-  toggle.onclick = () => select(task)
+  toggle.onclick = showGuide
 }
 
 function complete(message) {
@@ -118,16 +123,32 @@ function runStep(request, answer, next, correction) {
 }
 
 function startChart() {
-  el('plot').className = 'bar'
+  el('plot').classList.add('bar')
   runStep('Use bars and move the legend below.', 'The bars are in place. Moving the legend…',
     () => moveLegend(false), ['Put the legend on the right', () => moveLegend(true)])
 }
 
+function chartResult(request, answer) {
+  const plot = el('plot').classList
+  const bars = plot.contains('bar')
+  const right = plot.contains('right')
+  display('changed', request, answer, [
+    [right ? 'Move it below' : 'Put the legend on the right', () => moveLegend(!right)],
+    [bars ? 'Use lines' : 'Use bars', () => changeType(!bars)],
+    ['Start over', () => select(task)]
+  ])
+}
+
+function changeType(bars) {
+  el('plot').classList.toggle('bar', bars)
+  chartResult(bars ? 'Use bars.' : 'Use lines.', bars ? 'The chart now shows bars.' : 'The chart now shows lines.')
+}
+
 function moveLegend(right) {
-  el('plot').className = right ? 'bar right' : 'bar below'
-  display('changed', right ? 'Actually, put the legend on the right.' : 'Put the legend below.',
-    right ? 'The legend is now on the right.' : 'The legend is now below the bars.',
-    [[right ? 'Move it below' : 'Put the legend on the right', () => moveLegend(!right)], ['Start over', () => select(task)]])
+  el('plot').classList.toggle('right', right)
+  el('plot').classList.toggle('below', !right)
+  chartResult(right ? 'Actually, put the legend on the right.' : 'Put the legend below.',
+    right ? 'The legend is now on the right.' : 'The legend is now below the chart.')
 }
 
 function appearance(dark) {
@@ -158,11 +179,18 @@ function command(text) {
   if (/^(stop|cancel)$/i.test(text)) return stop()
   if (phase === 'paused' && /^resume$/i.test(text)) return resumeStep()
   if (/^(clear|clear pointer)$/i.test(text) && !el('clear').hidden) return clearPointer()
-  if (/where|show me|show pointer/i.test(text)) return select(task)
+  if (/where|show me|show pointer/i.test(text)) return showGuide()
   if (task === 'chart') {
-    if (/right/i.test(text)) return moveLegend(true)
-    if (/bar/i.test(text)) return startChart()
-    if (/below|bottom/i.test(text)) return moveLegend(false)
+    const bars = /\bbars?\b/i.test(text)
+    const lines = /\blines?\b/i.test(text)
+    const right = /\bright\b/i.test(text)
+    const below = /\b(below|bottom)\b/i.test(text)
+    if (bars && below && !right) return startChart()
+    if (right || below) {
+      if (bars || lines) el('plot').classList.toggle('bar', bars)
+      return moveLegend(right)
+    }
+    if (bars || lines) return changeType(bars)
   }
   if (task === 'theme' && /light|dark/i.test(text)) return appearance(/dark/i.test(text))
   if (task === 'mail') {
@@ -173,7 +201,7 @@ function command(text) {
   if (phase !== 'review') el('answer').textContent = 'Try a suggestion below the desktop.'
 }
 
-for (const button of document.querySelectorAll('[data-task]')) button.onclick = () => select(button.dataset.task)
+for (const button of taskButtons) button.onclick = () => select(button.dataset.task)
 el('restart').onclick = () => select(task)
 el('mode').onclick = () => setVoice(!voice)
 function syncTheme() {
@@ -188,7 +216,7 @@ el('stop').onclick = stop
 el('keep').onclick = () => complete('Draft kept.')
 el('send').onclick = () => complete('Review complete.')
 el('clear').onclick = clearPointer
-el('chart-type').onclick = startChart
+el('chart-type').onclick = () => changeType(!el('plot').classList.contains('bar'))
 el('minimize').onclick = () => minimize(true)
 el('restore').onclick = () => minimize(false)
 el('input').oninput = () => { el('submit').hidden = !el('input').value.trim() }

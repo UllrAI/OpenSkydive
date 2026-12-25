@@ -114,7 +114,7 @@ summary::-webkit-details-marker { display: none }
   .native dl { grid-template-columns: 1fr; gap: 18px }
 }
 .showcase { text-align: center; padding: clamp(52px, 5vw, 90px) 0 }
-:is(.showcase,.faq) h2 { font-size: clamp(30px, 3vw, 46px); line-height: 1.15; letter-spacing: -.05em; margin: 0; text-wrap: balance }
+:is(.showcase,.faq,.source-guide) h2 { font-size: clamp(30px, 3vw, 46px); line-height: 1.15; letter-spacing: -.05em; margin: 0; text-wrap: balance }
 :is(.showcase,.faq,.article,.instructions) p, .interior > p { color: var(--muted); margin: 14px 0; max-width: none }
 .showcase > p { font-size: 18px }
 .scenarios { display: grid; grid-template-columns: repeat(3,1fr); gap: 6%; margin: 32px 0 0 }
@@ -124,7 +124,10 @@ summary::-webkit-details-marker { display: none }
 .mail { background-position: 100% }
 .scenarios h3 { margin: 12px 0 0; font-size: 22px; line-height: 1.25; letter-spacing: -.04em }
 .scenarios p { text-wrap: pretty }
-.faq { display: grid; grid-template-columns: 30% 1fr; gap: 7%; padding: 72px 0 92px; border-top: 1px solid var(--line) }
+.faq, .source-guide { display: grid; grid-template-columns: 30% 1fr; gap: 7%; padding: 72px 0 92px; border-top: 1px solid var(--line) }
+.source-guide { padding-block: 56px; overflow-wrap: anywhere }
+.source-guide p { color: var(--muted); margin: 0 0 14px; text-wrap: pretty }
+.source-guide .guide-links { margin-bottom: 12px }
 .faq details { border-bottom: 1px solid var(--line); padding: 20px 0 }
 .faq details:first-child { padding-top: 4px }
 .faq summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 18px; letter-spacing: -.025em; font-weight: 620 }
@@ -151,6 +154,7 @@ summary::-webkit-details-marker { display: none }
 .guide-links a:hover, .references a:hover { text-decoration-color: currentColor }
 .byline, .references { color: var(--muted); font-size: 14px }
 .byline { margin-bottom: 14px }
+.updated { white-space: nowrap }
 .article .choice { max-width: 76ch; font-size: clamp(17px, 1.5vw, 20px) }
 .article :target { scroll-margin-top: 24px }
 .article h2 { line-height: 1.25; letter-spacing: -.025em }
@@ -181,7 +185,7 @@ td { width: 28% }
   .mobile { display: block }
   .mobile nav { display: grid; gap: 0; min-width: 200px }
   .scenarios { gap: 3% }
-  .faq { grid-template-columns: 1fr; gap: 30px }
+  .faq, .source-guide { grid-template-columns: 1fr; gap: 30px }
 }
 @media (max-width: 740px) {
   .mast { height: 68px }
@@ -199,7 +203,7 @@ td { width: 28% }
   .scenarios h3 { margin: 0; font-size: 19px }
   .scenarios a p { margin: 6px 0 0; font-size: 15px }
   .spot { grid-row: span 2; width: 100% }
-  .faq { padding: 40px 0 56px }
+  .faq, .source-guide { padding: 40px 0 56px }
   .faq summary { font-size: 16px }
   .foot { padding: 28px 0 }
   .foot nav { gap: 0 16px; font-size: 14px }

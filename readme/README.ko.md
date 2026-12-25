@@ -29,13 +29,13 @@
 | **다크 모드 찾기** | **메일 초안 작성** |
 | ![다크 모드 찾기](../docs/assets/appearance.webp) | ![메일 초안 작성](../docs/assets/mail.webp) |
 
-날개 아이콘을 눌러 영어 키워드를 입력하세요. 차트는 `bars` 다음에 `right`, 화면 설정은 `dark`, 메일은 `draft` 다음에 `gear`를 사용합니다. 음성 입력은 모의 기능이며 녹음하지 않습니다.
+날개 아이콘을 눌러 영어 키워드를 입력하세요. 차트는 `bars below` 다음에 `right`, 화면 설정은 `dark`, 메일은 `draft` 다음에 `gear`를 사용합니다. 음성 입력은 모의 기능이며 녹음하지 않습니다.
 
 작업 창으로 포인터를 옮기면 일시 정지합니다. **Resume**으로 계속하고 **Stop**으로 종료하세요. 입력란이 비어 있으면 1초 안에 **Esc**를 두 번 눌러도 멈춥니다.
 
 ## OpenAI Skydive와 무엇이 다른가요?
 
-[OpenAI Skydive](https://openai.com/index/meet-skydive/)는 사용자의 허락을 받아 Mac 화면을 보고 앱을 조작합니다. OpenSkydive는 브라우저 프로토타입과 SwiftUI 화면 코드, 시스템 설계를 공개해 각 동작의 처리 과정을 살펴볼 수 있습니다. [기능 비교](../docs/skydive.md)
+[OpenAI Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)는 Windows와 macOS 26 이상의 ChatGPT 데스크톱 앱에서 사용할 수 있습니다. 독립 프로젝트인 OpenSkydive의 네이티브 미리보기는 macOS 14 이상을 실행하는 Apple Silicon Mac에서 작동합니다. Windows에서는 브라우저로 예제 데이터를 사용해 볼 수 있습니다. [기능 비교](../docs/skydive.md)
 
 | 기능 | 현재 브라우저 버전 | Mac 미리보기 |
 | --- | --- | --- |

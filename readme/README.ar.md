@@ -31,13 +31,13 @@
 | **العثور على الوضع الداكن** | **كتابة مسودة رسالة** |
 | ![العثور على الوضع الداكن](../docs/assets/appearance.webp) | ![كتابة مسودة رسالة](../docs/assets/mail.webp) |
 
-انقر على الجناح واكتب الكلمات المفتاحية بالإنجليزية. جرّب `bars` ثم `right` للرسم و`dark` للمظهر و`draft` ثم `gear` للبريد. الإدخال الصوتي محاكاة فقط.
+انقر على الجناح واكتب الكلمات المفتاحية بالإنجليزية. جرّب `bars below` ثم `right` للرسم و`dark` للمظهر و`draft` ثم `gear` للبريد. الإدخال الصوتي محاكاة فقط.
 
 حرّك المؤشر داخل نافذة العمل لإيقاف المهمة مؤقتًا. اختر **Resume** للمتابعة أو **Stop** للإنهاء. عندما يكون الحقل فارغًا يمكنك أيضًا ضغط **Esc** مرتين خلال ثانية.
 
 ## ما الفرق بين OpenSkydive وOpenAI Skydive؟
 
-يمكن لتطبيق [OpenAI Skydive](https://openai.com/index/meet-skydive/) رؤية شاشة جهاز Mac والتحكم في التطبيقات بإذنك. يتيح لك مشروع OpenSkydive تجربة ثلاث مهام في المتصفح والاطلاع على كود تصاميم SwiftUI وبنية التطبيق المقترحة. [OpenAI Skydive ↔ OpenSkydive](../docs/skydive.md)
+يتوفر [OpenAI Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) في تطبيق ChatGPT لسطح المكتب على Windows وmacOS 26 أو أحدث. أما OpenSkydive فهو مشروع مستقل. تتطلب نسخة المعاينة جهاز Mac بشريحة Apple ونظام macOS 14 أو أحدث. على Windows يمكنك تجربة المهام في المتصفح ببيانات تجريبية. [OpenAI Skydive ↔ OpenSkydive](../docs/skydive.md)
 
 | الميزة | تجربة المتصفح | نسخة Mac التجريبية |
 | --- | --- | --- |

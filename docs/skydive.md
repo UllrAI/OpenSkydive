@@ -1,12 +1,18 @@
 # Skydive 的界面与交互调研
 
-2026 年 12 月 15 日 · [交互原型](https://openskydive.run/) · [设计稿](design.md) · [需求](PRD.md)
+初稿 2026 年 12 月 15 日 · 更新于 2026 年 12 月 26 日 · [交互原型](https://openskydive.run/zh/demo/) · [设计稿](design.md) · [需求](PRD.md)
 
 **用户一直在看自己的工作。** [发布文章](https://openai.com/index/meet-skydive/)把语音、键盘、屏幕反馈和执行放在同一个循环里。把它画成「任务侧栏 + 内容 + 对话」有三个问题。用户要在两处核对同一份内容，聊天记录抢走操作空间，而且很难看出助手此刻究竟在听、在做，还是在等确认。
 
+## 平台与版本
+
+OpenAI 在 [12 月 18 日的公告更新](https://openai.com/index/meet-skydive/)中确认 Skydive 已支持 Windows。[官方使用指南](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)列出的 Mac 系统要求是 macOS 26 或更高版本。能否使用还取决于账号、工作区和所在地区。下表记录的是 Mac 端交互，快捷键和权限步骤不适用于 Windows。
+
+[OpenSkydive 原生预览版](mac.md#中文使用说明)面向运行 macOS 14 或更高版本的 Apple 芯片 Mac。Windows 用户可用[浏览器演示](https://openskydive.run/zh/demo/)试三个任务。演示只操作页面中的示例窗口，不读取本机桌面。
+
 ## 从打开到停止
 
-下表按[官方交互教程](https://learn.chatgpt.com/docs/features/skydive)逐步观察界面，再用 [Mac 使用指南](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)核对按键和边界。右栏是 OpenSkydive 的设计决定。下方图片均为本项目制作。
+下表按[官方交互教程](https://learn.chatgpt.com/docs/features/skydive)逐步观察界面，再用 [Mac 与 Windows 使用指南](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)核对按键和边界。右栏是 OpenSkydive 的设计决定。下方图片均为本项目制作。
 
 | 时刻 | Skydive 的表现 | OpenSkydive 的处理 |
 | --- | --- | --- |
@@ -22,7 +28,7 @@
 
 ## 三个预设怎么验收
 
-1. **在幻灯片里改图。** 采用[帮助页中的图表例子](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)。先指出图表类型。接着改成柱形，把图例放下方。执行中改口要求靠右。等待旧动作的截止时间，图例应仍在右边。这能分辨系统是否真的接受了新的指令。
+1. **在幻灯片里改图。** 采用[帮助页中的图表例子](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)。先指出图表类型。接着改成柱形，把图例放下方。执行中改口要求靠右。等待旧动作的截止时间，图例应仍在右边。这能分辨系统是否真的接受了新的指令。
 2. **在系统设置中找深色模式。** 同一帮助页把「在哪」和「帮我打开」分成两次请求。第一句只能改变屏幕标注，第二句才改变外观。可以直接点击被圈出的控件。
 3. **从备忘录起草邮件。** [MacStories 的现场报道](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)记录了说到一半已进入撰写窗口的例子。这里的拍摄计划、Maya、保留草稿和发送确认都是本项目的设计。真实客户端须再次核对收件人及正文，网页不会发信。
 
@@ -34,6 +40,6 @@
 
 - [MacStories](https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/)还记录了在 Photo Booth 画面上实时记分，以及口述尚未结束就打开快捷指令编辑器。这要求标注能跟随目标移动，也要求执行与收音能并行。摄像头记分和任意应用自动化目前没有在网页中实现。
 - [实机分帧记录](https://www.ayautomate.com/blog/openai-skydive)中，状态先从聆听切到工作，内容随后逐步出现。这个观察用于决定反馈顺序，无法据此推定稳定延迟。[Axios 的报道](https://www.axios.com/2026/12/14/openai-skydive-speech-computing)也讨论了说话过程中改变方向的体验。
-- [官方教程的设置面板](https://learn.chatgpt.com/docs/features/skydive)还涉及自定义指令、键盘焦点、记忆重置和模型速度。[帮助页](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)将操作速度与模型速度分开，也说明了静默聆听的用量、过半时的确认和额度耗尽的处理。网页只调动作间隔。原生版使用所选模型服务自己的用量与计费规则。
+- [官方教程的设置面板](https://learn.chatgpt.com/docs/features/skydive)还涉及自定义指令、键盘焦点、记忆重置和模型速度。[帮助页](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)将操作速度与模型速度分开，也说明了静默聆听的用量、过半时的确认和额度耗尽的处理。网页只调动作间隔。原生版使用所选模型服务自己的用量与计费规则。
 - [MailX](https://github.com/GuqierMcl/MailX)提供材质和明暗层次参考。[SayKuku](saykuku.md)提供悬浮窗、快捷键和音频生命周期的实现起点。两个项目的导航结构都不进入工作桌面。
-- [发布文章](https://openai.com/index/meet-skydive/)对停止和退出做了概括。按键细节采用更具体的 Mac 帮助页。官方功能范围、订阅、速度和数据处理承诺不能直接套用到 OpenSkydive。当前核对基于公开材料与交互教程，尚未在本机登录 Skydive 做逐项对测。
+- [发布文章](https://openai.com/index/meet-skydive/)对停止和退出做了概括。按键细节采用使用指南的 Mac 部分。官方功能范围、订阅、速度和数据处理承诺不能直接套用到 OpenSkydive。当前核对基于公开材料与交互教程，尚未在本机登录 Skydive 做逐项对测。
