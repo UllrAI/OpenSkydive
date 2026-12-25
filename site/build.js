@@ -127,7 +127,7 @@ function renderPage(locale, page) {
   let body
   if (page === 'home') {
     const magxPath = {'zh-Hans': '/', 'zh-Hant': '/zh-hant/', ja: '/ja/', ko: '/ko/', es: '/es/'}[lang] ?? '/en/'
-    const magx = `https://magxai.com${magxPath}?utm_source=openskydive&amp;utm_medium=referral&amp;utm_campaign=magxai&amp;utm_content=hero`
+    const magx = `https://magxai.com${magxPath}?utm_source=openskydive&amp;utm_medium=referral&amp;utm_campaign=magxai&amp;utm_content=hero_b`
     body = `<div class="sky">
       ${nav}
       <div class="hero">
@@ -139,10 +139,12 @@ function renderPage(locale, page) {
           ${demoButton}
         </div>
         <div class="requirements"><a class="mac-preview" href="${preview.href}" ${event('release-open')}>${preview.textContent}</a> <span dir="ltr">Apple silicon · macOS 14+</span></div>
-        <a class="magx" href="${magx}" target="_blank" rel="sponsored noopener" ${event('magxai-click')} data-umami-event-placement="hero">
-          <img src="/magxai-device.webp" alt="" width="66" height="88">
-          <span><strong>${ui.magx[0]}</strong><bdi>MagX AI</bdi> · ${ui.magx[1]}</span>
-          <small lang="en">Sponsor</small><span aria-hidden="true">↗</span>
+        <a class="magx" href="${magx}" target="_blank" rel="sponsored noopener" ${event('magxai-click')} data-umami-event-placement="hero" data-umami-event-variant="b" data-umami-event-content="hero_b">
+          <img src="/magxai-device.webp" alt="" width="96" height="128">
+          <span><strong>${ui.magx[0]}</strong>${ui.magx[1]}
+            <span class="magx-link"><bdi>MagX AI</bdi> · ${ui.magx[2]} <span aria-hidden="true">${lang === 'ar' ? '←' : '→'}</span></span>
+          </span>
+          <small lang="en">Sponsor</small>
         </a>
       </div>
     </div>

@@ -20,14 +20,16 @@ if (document.body.classList.contains('home') &&
   location.replace('demo/' + location.search + location.hash)
 }
 
-const magx = document.querySelector('.hero .magx')
+const magx = document.querySelector('.magx')
 if (magx && 'IntersectionObserver' in window) {
   const observer = new IntersectionObserver(([entry]) => {
     if (document.hidden || entry.intersectionRatio < 0.5) return
     document.removeEventListener('visibilitychange', observe)
     observer.disconnect()
-    const {umamiEventPage: page, umamiEventLanguage: language, umamiEventPlacement: placement} = magx.dataset
-    const record = () => window.umami?.track('magxai-impression', {page, language, placement})
+    const {umamiEventPage: page, umamiEventLanguage: language,
+      umamiEventPlacement: placement, umamiEventVariant: variant,
+      umamiEventContent: content} = magx.dataset
+    const record = () => window.umami?.track('magxai-impression', {page, language, placement, variant, content})
     if (window.umami) record()
     else window.addEventListener('load', record, {once: true})
   }, {threshold: 0.5})
