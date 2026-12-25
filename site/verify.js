@@ -76,9 +76,10 @@ for (const [url, doc] of pages) {
     assert.equal(link.dataset.umamiEventPage, type, url)
   }
   const promos = doc.querySelectorAll('a[href^="https://magxai.com/"]')
-  assert.equal(promos.length, type === 'home' ? 1 : 0, url)
-  if (type === 'home') {
-    const promo = promos[0]
+  assert.equal(promos.length, type === 'home' ? 2 : 0, url)
+  for (const [index, promo] of promos.entries()) {
+    const variant = index === 0 ? 'c' : 'd'
+    assert(promo.classList.contains(index === 0 ? 'magx-full' : 'magx-short'), url)
     assert(promo.closest('.hero'), url)
     assert.equal(promo.querySelector('img').getAttribute('src'), '/magxai-device.webp', url)
     assert.equal(promo.querySelector('small').textContent, 'Sponsor', url)
@@ -86,14 +87,16 @@ for (const [url, doc] of pages) {
     assert.equal(promo.getAttribute('rel'), 'sponsored noopener', url)
     assert.equal(promo.dataset.umamiEvent, 'magxai-click', url)
     assert.equal(promo.dataset.umamiEventPlacement, 'hero', url)
-    assert.equal(promo.dataset.umamiEventVariant, 'c', url)
-    assert.equal(promo.dataset.umamiEventContent, 'hero_c', url)
+    assert.equal(promo.dataset.umamiEventVariant, variant, url)
+    assert.equal(promo.dataset.umamiEventContent, `hero_${variant}`, url)
     assert(promo.querySelector('.magx-link').textContent.includes('MagX AI'), url)
     const target = new URL(promo.href)
     const paths = {'zh-Hans': '/', 'zh-Hant': '/zh-hant/', ja: '/ja/', ko: '/ko/', es: '/es/'}
     assert.equal(target.pathname, paths[lang] ?? '/en/', url)
-    assert.equal(target.search, '?utm_source=openskydive&utm_medium=referral&utm_campaign=magxai&utm_content=hero_c', url)
+    assert.equal(target.search, `?utm_source=openskydive&utm_medium=referral&utm_campaign=magxai&utm_content=hero_${variant}`, url)
     assert(promo.textContent.includes('MagX AI') && promo.textContent.includes('iPhone'), url)
+  }
+  if (type === 'home') {
     assert(doc.title.startsWith('OpenSkydive | '), url)
     assert(doc.querySelector('.sky'), url)
     assert(doc.querySelector('.hero .native-label').textContent.includes('NATIVE macOS'), url)

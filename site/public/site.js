@@ -20,8 +20,8 @@ if (document.body.classList.contains('home') &&
   location.replace('demo/' + location.search + location.hash)
 }
 
-const magx = document.querySelector('.magx')
-if (magx && 'IntersectionObserver' in window) {
+for (const magx of document.querySelectorAll('.magx')) {
+  if (!('IntersectionObserver' in window)) break
   const observer = new IntersectionObserver(([entry]) => {
     if (document.hidden || entry.intersectionRatio < 0.5) return
     document.removeEventListener('visibilitychange', observe)

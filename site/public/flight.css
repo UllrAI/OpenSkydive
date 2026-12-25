@@ -186,7 +186,10 @@
   .sky { background: #051ba2 url(sky-portrait.webp) center bottom / 100% 100% no-repeat }
   .positioning:lang(zh), .native-intro:lang(zh) { font-size: clamp(14px, 4.1vw, 18px) }
 }
+.magx-short { display: none }
 @media (max-width: 620px) {
+  .magx-full { display: none }
+  .magx-short { display: flex }
   .magx { margin-top: 20px; gap: 8px; padding: 10px; font-size: 12px }
   .magx strong { font-size: 16px; padding-inline-end: 0 }
   .magx-link { padding-inline-end: 36px }
