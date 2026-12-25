@@ -26,6 +26,6 @@ The silent `public/chart.mp4` records the 1120 × 640 browser demo at 10 fps. Ch
 
 Umami measures clicks to the star button, source files, browser demo and release pages. GitHub confirms stars and downloads separately.
 
-The MagX AI homepage link uses the new design (B).
+The MagX AI homepage link uses the iPhone question copy (C).
 
-Umami records `magxai-impression` once per page when the tab is visible and at least half the link is in view. `magxai-click` tracks activation. Both events include page, language, placement, variant and content. For CTR, divide clicks by impressions for the same content. MagX AI records arrivals with `utm_source=openskydive`, `utm_medium=referral`, `utm_campaign=magxai` and `utm_content` matching the event content (`hero_b`). Contact clicks use `ad_source` and `ad_content`.
+Umami records `magxai-impression` once per page when the tab is visible and at least half the link is in view. `magxai-click` tracks activation. Both events include page, language, placement, variant and content. For CTR, divide clicks by impressions for the same content. MagX AI records arrivals with `utm_source=openskydive`, `utm_medium=referral`, `utm_campaign=magxai` and `utm_content` matching the event content (`hero_c`). Contact clicks use `ad_source` and `ad_content`.
